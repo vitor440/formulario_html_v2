@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="container-header">
+            <h2>Formulário de Inscrição</h2>
+        </div>
+        <div class="container-body">
+            <form>
+                <div class="input-box">
+                
+                <div class="fullname">
+                    <label for="fullname"><span class="enumerated">1.</span> Nome Completo <span class="required-field">*</span></label>
+                    <br>
+                    <input type="text" name="fullname"  id="fullname" min="1", max="30" class="blocked" placeholder="Primeiro nome" required>
+                </div>
+                <div class="fullname">
+                    <input type="text" name="fullname" id="fullname"  min="1", max="30" class="blocked" placeholder="Último nome" required>
+                </div>
+                    
+                </div>
+
+                <div class="input-box">
+                    <label for="contato"><span class="enumerated">2.</span> Telefone <span>*</span></label>
+                    <input type="text" name="contato" id="contato" min="1" max="30" class="blocked" placeholder="Número de telefone">
+                </div>
+                <div class="input-box">
+                    <label for="email"><span class="enumerated">3.</span> Email <span>*</span></label>
+                    <input type="text" name="email" id="email" min="1" max="30" class="blocked" placeholder="Email">
+                </div>
+
+                <div class="input-box">
+                    <label for="data-chegada"><span class="enumerated">4.</span> Data de Nascimento <span>*</span></label>
+                    <input type="date" name="data-chegada" id="data-chegada" min="1" max="30" class="blocked" placeholder="Data de Nascimento">
+                </div>
+                <div class="input-box">
+                    <label for="endereco"><span class="enumerated">5.</span> Endereço <span>*</span></label>
+                    <input type="text" name="endereco" id="endereco" min="1" max="30" class="endereco-blocked" placeholder="Endereço">
+                </div>
+
+                <input type="submit" value="submeter" class="submit-button">
+            </form>
+            
+            
+
+            
+        </div>
+    </div>
+</body>
+</html>

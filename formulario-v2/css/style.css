@@ -1,0 +1,95 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1e303f;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: #0cdfbb;
+}
+
+p, label {
+    color: #0cdfbb;
+    
+}
+
+
+.container-header {
+    height: 120px;
+}
+
+
+.container-header h2 {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.blocked {
+    display: block;
+}
+
+.fullname {
+    display: inline-block;
+}
+
+.enumerated {
+    color: #ec9c07;
+}
+
+input[type="text"],
+input[type="date"] {
+    border: 1px solid #ccc;
+    background-color: #1e303f;
+    height: 30px;
+    margin: 10px 12px 68px 0px;
+    color: #ffffff;
+    width: 612px;
+}
+
+.fullname input {
+    border: 1px solid #ccc;
+    background-color: #1e303f;
+    height: 30px;
+    margin: 10px 12px 68px 0px;
+    width: 300px;
+}
+
+
+
+.container-body {
+
+    width: 35%;
+    margin: auto;
+    margin-left: 660px;
+}
+
+.input-box-endereco .endereco-blocked{
+
+    margin-bottom: 0px;
+    
+}
+
+
+.submit-button {
+    height: 30px;
+    width: 120px;
+    background-color: #1e303f;
+    border: 1px solid #0cdfbb;
+    color: #0cdfbb;
+    transition: 0.4s;
+}
+
+.submit-button:hover {
+    background-color: #0cdfbb;
+    border: 1px solid #1e303f;
+    color: #1e303f;
+    cursor: pointer;
+}
