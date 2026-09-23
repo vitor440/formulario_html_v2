@@ -9,7 +9,7 @@ formulario digital desenvolvido em html
 
 1. Clone o repositório
 ```
-https://github.com/vitor440/formulario_html_v2.git
+git clone https://github.com/vitor440/formulario_html_v2.git
 ```
 
 2. Abra o arquivo 'index.html' no navegador.
